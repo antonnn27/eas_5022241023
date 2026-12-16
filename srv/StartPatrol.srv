@@ -1,0 +1,12 @@
+# Memulai misi patroli.
+# Jika semua array kosong -> memakai titik dari parameter (config/patrol_points.yaml).
+# Jika diisi -> memakai titik dari request (panjang array harus sama).
+string[]  names
+float64[] xs
+float64[] ys
+float64[] yaws_deg
+bool      return_home
+---
+bool   success
+string message
+int32  n_points

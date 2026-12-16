@@ -1,0 +1,10 @@
+# Titik patroli (frame: map). Diambil dengan point_picker.py di RViz.
+# Ganti nilai di sini TANPA mengubah kode.
+patrol_points:
+  - {name: P1_RuangKiriBawah,   x: -0.72, y:  1.69, yaw_deg: 0.0}
+  - {name: P2_RuangKecilTengah, x:  1.12, y:  2.97, yaw_deg: 0.0}
+  - {name: P3_RuangKananAtas,   x:  5.82, y: -3.00, yaw_deg: 0.0}
+  - {name: P4_RuangKananBawah,  x: -6.42, y: -2.04, yaw_deg: 0.0}
+
+# Titik awal = posisi spawn turtlebot3_house
+home: {x: -3.0, y: 1.0, yaw_deg: 0.0}

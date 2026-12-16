@@ -1,0 +1,4 @@
+*.bag
+*.bag.active
+*.pyc
+__pycache__/
