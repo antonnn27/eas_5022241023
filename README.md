@@ -34,7 +34,7 @@ sudo apt install ros-noetic-turtlebot3 ros-noetic-turtlebot3-simulations \
 echo "export TURTLEBOT3_MODEL=burger" >> ~/.bashrc && source ~/.bashrc
 
 cd ~/catkin_ws/src
-git clone <URL_REPO_ANDA> eas_5022241023      # atau salin folder ini
+git clone https://github.com/antonnn27/eas_5022241023.git eas_5022241023      # atau salin folder ini
 cd ~/catkin_ws && catkin_make && source devel/setup.bash
 chmod +x src/eas_5022241023/scripts/*.py src/eas_5022241023/tools/*.py
 mkdir -p ~/eas_bags ~/eas_results
