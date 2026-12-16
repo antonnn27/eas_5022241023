@@ -117,3 +117,7 @@ rosrun tf view_frames           # menghasilkan frames.pdf
 
 ## Pernyataan penggunaan AI
 Sebagian kerangka kode dan dokumentasi disusun dengan bantuan Claude (Anthropic), lalu diuji, disesuaikan, dan dijalankan oleh penulis.
+
+## Hasil
+- Video demo: https://www.youtube.com/watch?v=9YZ5sr29j_g
+- Rosbag (mapping.bag, mission.bag): https://drive.google.com/drive/folders/17Z0RG22_m2FkV8pPnSSJuOKWTR72UAnw
